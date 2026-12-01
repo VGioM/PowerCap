@@ -158,4 +158,4 @@ L'interface utilise [egui](https://github.com/emilk/egui). Les actions administr
 
 ## Licence
 
-[MIT](LICENSE) : tout le monde peut reprendre, modifier et améliorer PowerCap, tant que la mention de copyright est conservée.
+[GPL-3.0](LICENSE) : tout le monde peut reprendre, modifier et améliorer PowerCap, à condition de partager ses versions modifiées sous la même licence, avec leur code source.
